@@ -307,4 +307,4 @@ See [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for a one-page cheat sheet of every
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
