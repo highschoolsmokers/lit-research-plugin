@@ -34,8 +34,8 @@ Every quote is tagged with a confidence level (`[verified — original accessed]
 ### As a Claude Code plugin
 
 ```bash
-/plugin marketplace add highschoolsmokers/writer-utilities-marketplace
-/plugin install lit-research-plugin
+/plugin marketplace add highschoolsmokers/lit-research-plugin
+/plugin install lit-research-plugin@lit-research-plugin
 ```
 
 ### Manual install
