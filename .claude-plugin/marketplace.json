@@ -1,0 +1,14 @@
+{
+  "name": "lit-research-plugin",
+  "description": "Literary research plugin for writers — finds verified quotes from archives, builds citations, analyzes craft and theory across published texts. Integrates with second-reader for machine-verified source grounding.",
+  "owner": {
+    "name": "W.S. Gong"
+  },
+  "plugins": [
+    {
+      "name": "lit-research-plugin",
+      "source": "./",
+      "description": "Literary research plugin for writers — finds verified quotes from archives, builds citations, analyzes craft and theory across published texts. Integrates with second-reader for machine-verified source grounding."
+    }
+  ]
+}
